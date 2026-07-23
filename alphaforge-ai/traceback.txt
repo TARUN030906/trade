@@ -1,0 +1,3 @@
+Starting import check...
+SUCCESSFULLY IMPORTED EVERYTHING
+Import check done.

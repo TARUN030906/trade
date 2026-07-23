@@ -1,0 +1,83 @@
+name: AlphaForge AI Monorepo CI/CD
+
+on:
+  push:
+    branches: [ main, dev ]
+  pull_request:
+    branches: [ main, dev ]
+
+jobs:
+  backend-lint-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: 'pip'
+
+      - name: Install Backend Dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r apps/api/requirements.txt
+          pip install black isort mypy pytest-cov
+
+      - name: Code Formatting Check (Black)
+        run: black --check apps/api tests
+
+      - name: Import Sorts Check (isort)
+        run: isort --check-only apps/api tests
+
+      - name: Static Type Checking (mypy)
+        run: mypy --config-file pyproject.toml apps/api tests
+
+      - name: Run Backend Pytest
+        run: pytest --cov=apps/api tests/
+
+  frontend-build-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: 'npm'
+          cache-dependency-path: apps/web/package-lock.json
+
+      - name: Install Root & App Workspaces
+        run: |
+          npm ci --workspace=apps/web --workspace=packages/types --workspace=packages/shared --workspace=packages/config --workspace=packages/ui --workspace=packages/sdk
+
+      - name: Next.js Frontend Build
+        run: npm run build --workspace=apps/web
+
+      - name: Run Vitest Unit Tests
+        run: npx vitest run --workspace=apps/web --passWithNoTests
+
+  docker-image-checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Docker Buildx
+        uses: docker/setup-buildx-action@v3
+
+      - name: Build API image
+        uses: docker/build-push-action@v5
+        with:
+          context: ./apps/api
+          file: ./apps/api/Dockerfile
+          push: false
+          tags: alphaforge-api:latest
+
+      - name: Build Web image
+        uses: docker/build-push-action@v5
+        with:
+          context: ./apps/web
+          file: ./apps/web/Dockerfile
+          push: false
+          tags: alphaforge-web:latest

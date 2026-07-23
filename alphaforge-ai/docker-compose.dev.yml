@@ -1,0 +1,71 @@
+version: '3.8'
+
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: alphaforge-postgres-dev
+    environment:
+      POSTGRES_USER: alphaforge_user
+      POSTGRES_PASSWORD: alphaforge_secure_password_102
+      POSTGRES_DB: alphaforge_db
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_dev_data:/var/lib/postgresql/data
+    networks:
+      - alphaforge-dev-network
+
+  redis:
+    image: redis:7-alpine
+    container_name: alphaforge-redis-dev
+    ports:
+      - "6379:6379"
+    volumes:
+      - redis_dev_data:/data
+    networks:
+      - alphaforge-dev-network
+
+  api:
+    build:
+      context: ./apps/api
+      dockerfile: Dockerfile
+    container_name: alphaforge-api-dev
+    ports:
+      - "8000:8000"
+    environment:
+      - DATABASE_URL=postgresql+asyncpg://alphaforge_user:alphaforge_secure_password_102@postgres:5432/alphaforge_db
+      - REDIS_URL=redis://redis:6379/0
+      - ENV=development
+    depends_on:
+      - postgres
+      - redis
+    volumes:
+      - ./apps/api:/app
+    networks:
+      - alphaforge-dev-network
+
+  web:
+    build:
+      context: ./apps/web
+      dockerfile: Dockerfile
+    container_name: alphaforge-web-dev
+    ports:
+      - "3000:3000"
+    environment:
+      - NEXT_PUBLIC_API_URL=http://localhost:8000
+    depends_on:
+      - api
+    volumes:
+      - ./apps/web:/app
+      - /app/node_modules
+      - /app/.next
+    networks:
+      - alphaforge-dev-network
+
+volumes:
+  postgres_dev_data:
+  redis_dev_data:
+
+networks:
+  alphaforge-dev-network:
+    driver: bridge

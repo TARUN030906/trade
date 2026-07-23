@@ -1,0 +1,275 @@
+[
+  {
+    "id": "ETHUSDT:15m:1784517240.058217",
+    "symbol": "ETHUSDT",
+    "timeframe": "15m",
+    "timestamp": "2026-07-20T08:44:00.058028",
+    "market_summary": "ETH is bullish.",
+    "trend_summary": "Bullish trend.",
+    "strength_summary": "High agreement.",
+    "risk_summary": "Low risk.",
+    "supporting_factors": [],
+    "conflicting_factors": [],
+    "key_levels": {},
+    "evidence_timeline": [],
+    "confidence": {
+      "overall_confidence": 0.82,
+      "evidence_quality": 0.8,
+      "data_completeness": 0.8,
+      "agreement_score": 1.0,
+      "historical_reliability": 0.75,
+      "uncertainty_score": 0.2
+    },
+    "explainability": {
+      "evidence_used": [],
+      "confidence_reason": "Aligned markers",
+      "contributing_modules": [],
+      "disagreeing_modules": [],
+      "known_limitations": [],
+      "missing_information": [],
+      "timestamp": "2026-07-20T08:44:00.058069"
+    },
+    "conflicts": {
+      "conflict_summary": "Balanced",
+      "dominant_evidence": [],
+      "supporting_evidence": [],
+      "contradicting_evidence": []
+    },
+    "raw_evidence": [],
+    "limitations": []
+  },
+  {
+    "id": "ETHUSDT:15m:1784517297.349793",
+    "symbol": "ETHUSDT",
+    "timeframe": "15m",
+    "timestamp": "2026-07-20T08:44:57.349633",
+    "market_summary": "ETH is bullish.",
+    "trend_summary": "Bullish trend.",
+    "strength_summary": "High agreement.",
+    "risk_summary": "Low risk.",
+    "supporting_factors": [],
+    "conflicting_factors": [],
+    "key_levels": {},
+    "evidence_timeline": [],
+    "confidence": {
+      "overall_confidence": 0.82,
+      "evidence_quality": 0.8,
+      "data_completeness": 0.8,
+      "agreement_score": 1.0,
+      "historical_reliability": 0.75,
+      "uncertainty_score": 0.2
+    },
+    "explainability": {
+      "evidence_used": [],
+      "confidence_reason": "Aligned markers",
+      "contributing_modules": [],
+      "disagreeing_modules": [],
+      "known_limitations": [],
+      "missing_information": [],
+      "timestamp": "2026-07-20T08:44:57.349651"
+    },
+    "conflicts": {
+      "conflict_summary": "Balanced",
+      "dominant_evidence": [],
+      "supporting_evidence": [],
+      "contradicting_evidence": []
+    },
+    "raw_evidence": [],
+    "limitations": []
+  },
+  {
+    "id": "ETHUSDT:15m:1784517847.983914",
+    "symbol": "ETHUSDT",
+    "timeframe": "15m",
+    "timestamp": "2026-07-20T08:54:07.983798",
+    "market_summary": "ETH is bullish.",
+    "trend_summary": "Bullish trend.",
+    "strength_summary": "High agreement.",
+    "risk_summary": "Low risk.",
+    "supporting_factors": [],
+    "conflicting_factors": [],
+    "key_levels": {},
+    "evidence_timeline": [],
+    "confidence": {
+      "overall_confidence": 0.82,
+      "evidence_quality": 0.8,
+      "data_completeness": 0.8,
+      "agreement_score": 1.0,
+      "historical_reliability": 0.75,
+      "uncertainty_score": 0.2
+    },
+    "explainability": {
+      "evidence_used": [],
+      "confidence_reason": "Aligned markers",
+      "contributing_modules": [],
+      "disagreeing_modules": [],
+      "known_limitations": [],
+      "missing_information": [],
+      "timestamp": "2026-07-20T08:54:07.983811"
+    },
+    "conflicts": {
+      "conflict_summary": "Balanced",
+      "dominant_evidence": [],
+      "supporting_evidence": [],
+      "contradicting_evidence": []
+    },
+    "raw_evidence": [],
+    "limitations": []
+  },
+  {
+    "id": "ETHUSDT:15m:1784535151.995512",
+    "symbol": "ETHUSDT",
+    "timeframe": "15m",
+    "timestamp": "2026-07-20T13:42:31.993907",
+    "market_summary": "ETH is bullish.",
+    "trend_summary": "Bullish trend.",
+    "strength_summary": "High agreement.",
+    "risk_summary": "Low risk.",
+    "supporting_factors": [],
+    "conflicting_factors": [],
+    "key_levels": {},
+    "evidence_timeline": [],
+    "confidence": {
+      "overall_confidence": 0.82,
+      "evidence_quality": 0.8,
+      "data_completeness": 0.8,
+      "agreement_score": 1.0,
+      "historical_reliability": 0.75,
+      "uncertainty_score": 0.2
+    },
+    "explainability": {
+      "evidence_used": [],
+      "confidence_reason": "Aligned markers",
+      "contributing_modules": [],
+      "disagreeing_modules": [],
+      "known_limitations": [],
+      "missing_information": [],
+      "timestamp": "2026-07-20T13:42:31.993948"
+    },
+    "conflicts": {
+      "conflict_summary": "Balanced",
+      "dominant_evidence": [],
+      "supporting_evidence": [],
+      "contradicting_evidence": []
+    },
+    "raw_evidence": [],
+    "limitations": []
+  },
+  {
+    "id": "ETHUSDT:15m:1784535161.494718",
+    "symbol": "ETHUSDT",
+    "timeframe": "15m",
+    "timestamp": "2026-07-20T13:42:41.494591",
+    "market_summary": "ETH is bullish.",
+    "trend_summary": "Bullish trend.",
+    "strength_summary": "High agreement.",
+    "risk_summary": "Low risk.",
+    "supporting_factors": [],
+    "conflicting_factors": [],
+    "key_levels": {},
+    "evidence_timeline": [],
+    "confidence": {
+      "overall_confidence": 0.82,
+      "evidence_quality": 0.8,
+      "data_completeness": 0.8,
+      "agreement_score": 1.0,
+      "historical_reliability": 0.75,
+      "uncertainty_score": 0.2
+    },
+    "explainability": {
+      "evidence_used": [],
+      "confidence_reason": "Aligned markers",
+      "contributing_modules": [],
+      "disagreeing_modules": [],
+      "known_limitations": [],
+      "missing_information": [],
+      "timestamp": "2026-07-20T13:42:41.494608"
+    },
+    "conflicts": {
+      "conflict_summary": "Balanced",
+      "dominant_evidence": [],
+      "supporting_evidence": [],
+      "contradicting_evidence": []
+    },
+    "raw_evidence": [],
+    "limitations": []
+  },
+  {
+    "id": "ETHUSDT:15m:1784535297.060912",
+    "symbol": "ETHUSDT",
+    "timeframe": "15m",
+    "timestamp": "2026-07-20T13:44:57.060792",
+    "market_summary": "ETH is bullish.",
+    "trend_summary": "Bullish trend.",
+    "strength_summary": "High agreement.",
+    "risk_summary": "Low risk.",
+    "supporting_factors": [],
+    "conflicting_factors": [],
+    "key_levels": {},
+    "evidence_timeline": [],
+    "confidence": {
+      "overall_confidence": 0.82,
+      "evidence_quality": 0.8,
+      "data_completeness": 0.8,
+      "agreement_score": 1.0,
+      "historical_reliability": 0.75,
+      "uncertainty_score": 0.2
+    },
+    "explainability": {
+      "evidence_used": [],
+      "confidence_reason": "Aligned markers",
+      "contributing_modules": [],
+      "disagreeing_modules": [],
+      "known_limitations": [],
+      "missing_information": [],
+      "timestamp": "2026-07-20T13:44:57.060807"
+    },
+    "conflicts": {
+      "conflict_summary": "Balanced",
+      "dominant_evidence": [],
+      "supporting_evidence": [],
+      "contradicting_evidence": []
+    },
+    "raw_evidence": [],
+    "limitations": []
+  },
+  {
+    "id": "ETHUSDT:15m:1784535842.828311",
+    "symbol": "ETHUSDT",
+    "timeframe": "15m",
+    "timestamp": "2026-07-20T13:54:02.828201",
+    "market_summary": "ETH is bullish.",
+    "trend_summary": "Bullish trend.",
+    "strength_summary": "High agreement.",
+    "risk_summary": "Low risk.",
+    "supporting_factors": [],
+    "conflicting_factors": [],
+    "key_levels": {},
+    "evidence_timeline": [],
+    "confidence": {
+      "overall_confidence": 0.82,
+      "evidence_quality": 0.8,
+      "data_completeness": 0.8,
+      "agreement_score": 1.0,
+      "historical_reliability": 0.75,
+      "uncertainty_score": 0.2
+    },
+    "explainability": {
+      "evidence_used": [],
+      "confidence_reason": "Aligned markers",
+      "contributing_modules": [],
+      "disagreeing_modules": [],
+      "known_limitations": [],
+      "missing_information": [],
+      "timestamp": "2026-07-20T13:54:02.828215"
+    },
+    "conflicts": {
+      "conflict_summary": "Balanced",
+      "dominant_evidence": [],
+      "supporting_evidence": [],
+      "contradicting_evidence": []
+    },
+    "raw_evidence": [],
+    "limitations": []
+  }
+]

@@ -1,0 +1,115 @@
+
+=================================== ERRORS ====================================
+__________________ ERROR collecting tests/test_api_health.py __________________
+ImportError while importing test module 'C:\Users\Admin\Desktop\aitdernew\alphaforge-ai\tests\test_api_health.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+..\..\..\AppData\Local\Programs\Python\Python314\Lib\importlib\__init__.py:88: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests\test_api_health.py:9: in <module>
+    from main import app, get_redis_client
+apps\api\main.py:46: in <module>
+    from core.routers.strategy import router as strategy_router
+apps\api\core\routers\strategy.py:5: in <module>
+    from ...services.strategy.models import StrategyDefinition, BacktestConfig, BacktestResult, OptimizationConfig, OptimizationResult, MonteCarloConfig, MonteCarloResult, TradeLog
+E   ImportError: attempted relative import beyond top-level package
+_________________ ERROR collecting tests/test_derivatives.py __________________
+ImportError while importing test module 'C:\Users\Admin\Desktop\aitdernew\alphaforge-ai\tests\test_derivatives.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+..\..\..\AppData\Local\Programs\Python\Python314\Lib\importlib\__init__.py:88: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests\test_derivatives.py:5: in <module>
+    from apps.api.main import app
+E   ModuleNotFoundError: No module named 'apps'
+___________________ ERROR collecting tests/test_identity.py ___________________
+ImportError while importing test module 'C:\Users\Admin\Desktop\aitdernew\alphaforge-ai\tests\test_identity.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+..\..\..\AppData\Local\Programs\Python\Python314\Lib\importlib\__init__.py:88: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests\test_identity.py:11: in <module>
+    from main import app
+apps\api\main.py:46: in <module>
+    from core.routers.strategy import router as strategy_router
+apps\api\core\routers\strategy.py:5: in <module>
+    from ...services.strategy.models import StrategyDefinition, BacktestConfig, BacktestResult, OptimizationConfig, OptimizationResult, MonteCarloConfig, MonteCarloResult, TradeLog
+E   ImportError: attempted relative import beyond top-level package
+_____________________ ERROR collecting tests/test_oms.py ______________________
+ImportError while importing test module 'C:\Users\Admin\Desktop\aitdernew\alphaforge-ai\tests\test_oms.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+..\..\..\AppData\Local\Programs\Python\Python314\Lib\importlib\__init__.py:88: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests\test_oms.py:13: in <module>
+    from apps.api.main import app
+E   ModuleNotFoundError: No module named 'apps'
+__________________ ERROR collecting tests/test_portfolio.py ___________________
+ImportError while importing test module 'C:\Users\Admin\Desktop\aitdernew\alphaforge-ai\tests\test_portfolio.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+..\..\..\AppData\Local\Programs\Python\Python314\Lib\importlib\__init__.py:88: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests\test_portfolio.py:8: in <module>
+    from apps.api.main import app
+E   ModuleNotFoundError: No module named 'apps'
+____________________ ERROR collecting tests/test_regime.py ____________________
+ImportError while importing test module 'C:\Users\Admin\Desktop\aitdernew\alphaforge-ai\tests\test_regime.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+..\..\..\AppData\Local\Programs\Python\Python314\Lib\importlib\__init__.py:88: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests\test_regime.py:13: in <module>
+    from main import app
+apps\api\main.py:46: in <module>
+    from core.routers.strategy import router as strategy_router
+apps\api\core\routers\strategy.py:5: in <module>
+    from ...services.strategy.models import StrategyDefinition, BacktestConfig, BacktestResult, OptimizationConfig, OptimizationResult, MonteCarloConfig, MonteCarloResult, TradeLog
+E   ImportError: attempted relative import beyond top-level package
+___________________ ERROR collecting tests/test_strategy.py ___________________
+ImportError while importing test module 'C:\Users\Admin\Desktop\aitdernew\alphaforge-ai\tests\test_strategy.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+..\..\..\AppData\Local\Programs\Python\Python314\Lib\importlib\__init__.py:88: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests\test_strategy.py:4: in <module>
+    from apps.api.core.services.strategy.models import (
+E   ModuleNotFoundError: No module named 'apps'
+________________ ERROR collecting tests/test_workspace_api.py _________________
+ImportError while importing test module 'C:\Users\Admin\Desktop\aitdernew\alphaforge-ai\tests\test_workspace_api.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+..\..\..\AppData\Local\Programs\Python\Python314\Lib\importlib\__init__.py:88: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests\test_workspace_api.py:7: in <module>
+    from main import app
+apps\api\main.py:46: in <module>
+    from core.routers.strategy import router as strategy_router
+apps\api\core\routers\strategy.py:5: in <module>
+    from ...services.strategy.models import StrategyDefinition, BacktestConfig, BacktestResult, OptimizationConfig, OptimizationResult, MonteCarloConfig, MonteCarloResult, TradeLog
+E   ImportError: attempted relative import beyond top-level package
+============================== warnings summary ===============================
+apps\api\venv\Lib\site-packages\fastapi\testclient.py:1
+  C:\Users\Admin\Desktop\aitdernew\alphaforge-ai\apps\api\venv\Lib\site-packages\fastapi\testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+    from starlette.testclient import TestClient as TestClient  # noqa
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ===========================
+ERROR tests/test_api_health.py
+ERROR tests/test_derivatives.py
+ERROR tests/test_identity.py
+ERROR tests/test_oms.py
+ERROR tests/test_portfolio.py
+ERROR tests/test_regime.py
+ERROR tests/test_strategy.py
+ERROR tests/test_workspace_api.py
+!!!!!!!!!!!!!!!!!!! Interrupted: 8 errors during collection !!!!!!!!!!!!!!!!!!!
+1 warning, 8 errors in 34.77s

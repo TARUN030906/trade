@@ -1,0 +1,12 @@
+﻿playwright.config.ts(1,39): error TS2307: Cannot find module '@playwright/test' or its corresponding type declarations.
+src/components/dashboard/DashboardGrid.tsx(28,29): error TS2339: Property 'WidthProvider' does not exist on type 'typeof import("C:/Users/Admin/Desktop/aitdernew/alphaforge-ai/apps/web/node_modules/react-grid-layout/dist/index")'.
+src/components/dashboard/DashboardGrid.tsx(143,22): error TS2322: Type '{ children: Element[]; className: string; layouts: { lg: WidgetLayout[]; md: { w: number; x: number; i: string; y: number; h: number; minW?: number | undefined; minH?: number | undefined; maxW?: number | undefined; maxH?: number | undefined; static?: boolean | undefined; }[]; sm: { ...; }[]; }; ... 8 more ...; conta...' is not assignable to type 'IntrinsicAttributes'.
+  Property 'children' does not exist on type 'IntrinsicAttributes'.
+src/components/dashboard/DashboardGrid.tsx(152,102): error TS2345: Argument of type 'Layout[]' is not assignable to parameter of type 'WidgetLayout[]'.
+  Type 'readonly LayoutItem[]' is missing the following properties from type 'WidgetLayout': i, x, y, w, h
+src/components/nav/WorkspaceSwitcher.tsx(11,13): error TS2339: Property 'workspaces' does not exist on type 'WorkspaceState'.
+src/components/nav/WorkspaceSwitcher.tsx(11,25): error TS2339: Property 'activeWorkspaceId' does not exist on type 'WorkspaceState'.
+src/components/nav/WorkspaceSwitcher.tsx(11,44): error TS2339: Property 'setActiveWorkspace' does not exist on type 'WorkspaceState'.
+src/components/nav/WorkspaceSwitcher.tsx(12,37): error TS7006: Parameter 'w' implicitly has an 'any' type.
+src/components/nav/WorkspaceSwitcher.tsx(51,46): error TS7006: Parameter 'ws' implicitly has an 'any' type.
+vitest.config.ts(1,30): error TS2307: Cannot find module 'vitest/config' or its corresponding type declarations.

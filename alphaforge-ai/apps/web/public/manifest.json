@@ -1,0 +1,41 @@
+{
+    "name": "AlphaForge AI Portal",
+    "short_name": "AlphaForge",
+    "description": "Institutional-grade AI-powered trading platform with offline-first synchronization capabilities.",
+    "start_url": "/",
+    "display": "standalone",
+    "background_color": "#020617",
+    "theme_color": "#4f46e5",
+    "orientation": "any",
+    "scope": "/",
+    "categories": [
+        "finance",
+        "business"
+    ],
+    "icons": [
+        {
+            "src": "icons/icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "any maskable"
+        },
+        {
+            "src": "icons/icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "any maskable"
+        }
+    ],
+    "shortcuts": [
+        {
+            "name": "Sync Center",
+            "url": "/offline-center",
+            "description": "Monitor and sync offline operations logs"
+        },
+        {
+            "name": "AI Assistant",
+            "url": "/ai-assistant",
+            "description": "Ask AlphaForge AI Assistant"
+        }
+    ]
+}

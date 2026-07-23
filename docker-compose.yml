@@ -1,0 +1,77 @@
+version: '3.8'
+
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: trademind-postgres
+    environment:
+      POSTGRES_USER: trademind_user
+      POSTGRES_PASSWORD: trademind_secure_password_908
+      POSTGRES_DB: trademind_db
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U trademind_user -d trademind_db"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+    networks:
+      - trademind-network
+
+  redis:
+    image: redis:7-alpine
+    container_name: trademind-redis
+    ports:
+      - "6379:6379"
+    volumes:
+      - redis_data:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+    networks:
+      - trademind-network
+
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: trademind-backend
+    ports:
+      - "8000:8000"
+    environment:
+      - DATABASE_URL=postgresql://trademind_user:trademind_secure_password_908@postgres:5432/trademind_db
+      - REDIS_URL=redis://redis:6379/0
+      - ENV=development
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+    networks:
+      - trademind-network
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    container_name: trademind-frontend
+    ports:
+      - "3000:3000"
+    environment:
+      - NEXT_PUBLIC_API_URL=http://localhost:8000
+    depends_on:
+      - backend
+    networks:
+      - trademind-network
+
+volumes:
+  postgres_data:
+  redis_data:
+
+networks:
+  trademind-network:
+    driver: bridge

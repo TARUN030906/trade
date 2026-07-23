@@ -1,0 +1,46 @@
+.....F                                                                   [100%]
+================================== FAILURES ===================================
+________________________ test_marketplace_routes_exist ________________________
+tests\test_marketplace.py:236: in test_marketplace_routes_exist
+    assert response.status_code == 200
+E   assert 500 == 200
+E    +  where 500 = <Response [500 Internal Server Error]>.status_code
+------------------------------ Captured log call ------------------------------
+CRITICAL alphaforge-gateway-service:gateway_service.py:215 Rate Limiter sliding-window check errored: Error 22 connecting to localhost:6379. The remote computer refused the network connection.
+ERROR    alphaforge-database:database.py:45 Database session operation failed: (sqlalchemy.dialects.postgresql.asyncpg.ProgrammingError) <class 'asyncpg.exceptions.UndefinedTableError'>: relation "marketplace_strategies" does not exist
+[SQL: SELECT marketplace_strategies.creator_id, marketplace_strategies.name, marketplace_strategies.description, marketplace_strategies.strategy_type, marketplace_strategies.time_horizon, marketplace_strategies.asset_universe, marketplace_strategies.is_paper, marketplace_strategies.is_published, marketplace_strategies.current_version, marketplace_strategies.status, marketplace_strategies.id, marketplace_strategies.created_at, marketplace_strategies.updated_at 
+FROM marketplace_strategies 
+WHERE marketplace_strategies.is_published = true AND marketplace_strategies.status = $1::VARCHAR]
+[parameters: ('APPROVED',)]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+ERROR    alphaforge-gateway-middleware:gateway_middleware.py:191 Failed to commit API Request Snapshot log: (sqlalchemy.dialects.postgresql.asyncpg.ProgrammingError) <class 'asyncpg.exceptions.UndefinedTableError'>: relation "platform_api_request_logs" does not exist
+[SQL: INSERT INTO platform_api_request_logs (request_id, correlation_id, api_version, client_type, user_id, service_account_id, organization_id, auth_method, granted_scopes, endpoint, request_metadata, response_status, latency_ms, rate_limit_state, trace_id, timestamp, id) VALUES ($1::UUID, $2::VARCHAR, $3::VARCHAR, $4::VARCHAR, $5::UUID, $6::UUID, $7::UUID, $8::VARCHAR, $9::JSONB, $10::VARCHAR, $11::JSONB, $12::INTEGER, $13::INTEGER, $14::JSONB, $15::VARCHAR, $16::TIMESTAMP WITHOUT TIME ZONE, $17::UUID)]
+[parameters: (UUID('eee7ffbe-0090-4337-a8e0-4b2f7920300d'), 'corr_ec2079f2040b42a0', 'v1', 'web', None, None, None, 'public', '[]', '/marketplace/strategies', '{"method": "GET", "client_ip": "testclient", "query_params": {}}', 500, 515, '{"limit": 60, "remaining": 60, "allowed": true, "key": "default:testclient"}', 'trace_d45f33c1fd3a4107', datetime.datetime(2026, 7, 22, 17, 3, 59, 481668, tzinfo=datetime.timezone.utc), UUID('26c11a99-b684-40ec-a67e-14ab8002d6b3'))]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+============================== warnings summary ===============================
+apps\api\venv\Lib\site-packages\fastapi\testclient.py:1
+  C:\Users\Admin\Desktop\aitdernew\alphaforge-ai\apps\api\venv\Lib\site-packages\fastapi\testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+    from starlette.testclient import TestClient as TestClient  # noqa
+
+tests/test_marketplace.py::test_portfolio_replication_scaling
+  C:\Users\Admin\Desktop\aitdernew\alphaforge-ai\apps\api\core\services\strategy\portfolio_replication.py:123: RuntimeWarning: coroutine 'AsyncMockMixin._execute_mock_call' was never awaited
+    db.add(new_order)
+  Enable tracemalloc to get traceback where the object was allocated.
+  See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+
+tests/test_marketplace.py::test_portfolio_replication_scaling
+  C:\Users\Admin\Desktop\aitdernew\alphaforge-ai\apps\api\core\services\strategy\portfolio_replication.py:137: RuntimeWarning: coroutine 'AsyncMockMixin._execute_mock_call' was never awaited
+    db.add(new_trade)
+  Enable tracemalloc to get traceback where the object was allocated.
+  See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+
+tests/test_marketplace.py::test_portfolio_replication_scaling
+  C:\Users\Admin\Desktop\aitdernew\alphaforge-ai\apps\api\core\services\strategy\portfolio_replication.py:161: RuntimeWarning: coroutine 'AsyncMockMixin._execute_mock_call' was never awaited
+    db.add(pos)
+  Enable tracemalloc to get traceback where the object was allocated.
+  See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ===========================
+FAILED tests/test_marketplace.py::test_marketplace_routes_exist - assert 500 ...
+1 failed, 5 passed, 4 warnings in 35.15s
